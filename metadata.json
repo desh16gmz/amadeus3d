@@ -1,0 +1,8 @@
+{
+  "name": "Kurisu VRM Studio",
+  "description": "Interactive 3D VRM 1.0 anime character studio, turnaround viewer, expression rig, and VRM exporter built with Three.js and @pixiv/three-vrm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
